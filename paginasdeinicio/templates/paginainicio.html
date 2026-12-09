@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<main class="container py-5">
+    <section class="card card">
+        <h1 class="display-1 text-center">Bienvenido al Registro de Tareas</h1>
+    <div class="text-center">
+        {% if not user.is_authenticated %}
+            <a class="btn btn-secundary" href="/iniciarsesion">Iniciar Sesion</a>
+            <a class="btn btn-dark" href="/registro">Registrarse</a>
+        {% endif %}
+    </div>
+    </section>
+</main>
+{% endblock %}

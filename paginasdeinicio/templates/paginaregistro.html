@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+    <main class="container">
+        <div class="row">
+            <form action="/registro/" method = "POST" class="card card-body">
+                <h1 class="text-center">Registro</h1>
+                {{error}}
+                {% csrf_token %}
+                <div class="mb-3">
+                    <label for="username">Nombre de usuario</label>
+                    <input type="text" name="username", id="username" class="form-control" placeholder="Escribe tu usuario">
+                </div>
+                <div class="mb-3">
+                    <label for="password1">Contraseña</label>
+                    <input type="password" class="form-control" id="password1" name="password1" placeholder="Escribe tu contraseña">
+                </div>
+                <div class="mb-3">
+                    <label for="password2">Confirmar contraseña</label>
+                    <input type="password" class="form-control" id="password2" name="password2" placeholder="Escribe tu contraseña nuevamente">
+                </div>
+                <button class="btn btn-primary">
+                    Registrarse
+                </button>
+            </form>
+        </div>
+    </main>
+{% endblock %}
